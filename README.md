@@ -18,7 +18,7 @@ Success for the analysis means reconciling channel KPIs between SQL and pandas, 
 
 ## Key findings
 
-The source is simulated. See the [executive summary](reports/executive_summary.md) for generated results, statistical interpretation, the proposed pilot and limitations.
+The clean dataset contains 4,200 signups and 33,043 transactions. Month-one activity was 51.4% overall. Referral led at 63.5% and Social was at 43.2%, a gap of 20.3 percentage points. The channel association reflects the simulator’s assumptions and motivates a pilot. See the [executive summary](reports/executive_summary.md) for generated results, statistical interpretation, the proposed pilot and limitations.
 
 ## Tools and repository structure
 
@@ -41,6 +41,8 @@ Clone this repository, install packages with `python -m pip install -r requireme
 3. [03_analysis.ipynb](notebooks/03_analysis.ipynb) reconciles SQL and pandas, tests channel association and rebuilds the reports.
 
 ## Reports and presentation
+
+[Live Data Studio dashboard](https://datastudio.google.com/reporting/183920f2-4634-4dbf-aa33-cc4f851421b3/page/Oh4EG) has three KPI scorecards, a chronological trend, channel and county breakdowns, and a channel filter. Run `python src/dashboard_data.py` after notebook 01 to recreate its aggregate CSV for import.
 
 [Visual report](reports/visual_report.pdf) · [Filterable Excel summary](reports/stakeholder_summary.xlsx) · [Demo Day slides](reports/slides.pdf)
 
