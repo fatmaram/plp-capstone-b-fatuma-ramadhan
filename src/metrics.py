@@ -143,7 +143,7 @@ The Head of Growth should pilot a referral-led acquisition change and measure re
 
 ## Recommendations
 
-Run a 50/50 referral offer pilot against the existing signup experience, with assignment fixed per eligible prospect. Use month-one activity on all assigned eligible signups as the primary follow-up metric and track signup conversion separately to detect changes in the signup mix. Determine sample size and decision thresholds before launch. Monitor cost per month-one active user, fraud flags and complaints. Expand only if incremental outcomes justify the acquisition cost and guardrails hold.
+Run a 50/50 referral offer pilot against the existing signup experience, with assignment fixed per eligible prospect. Use the share of all randomized prospects who sign up within 14 days and transact in the calendar month after signup as the primary outcome. Track signup conversion separately and report conditional retention among signups as a secondary measure. Determine sample size and decision thresholds before launch. Monitor cost per month-one active user, fraud flags and complaints. Expand only if incremental outcomes justify the acquisition cost and guardrails hold.
 
 ## Business impact
 
